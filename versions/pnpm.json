@@ -4203,6 +4203,34 @@
     },
     "integrity": "sha512-X5D1CkiqQPAdxDvTrLUoki/YmdO5CQFf2yOvc7sxxXjynOspvppNbwFGrbNCBqrDMnlgQ8xQJLgV73YojLrHZw=="
   },
+  "12.25.0": {
+    "bin": {
+      "pn": "pn",
+      "pnpm": "pnpm",
+      "pnpx": "pnpx",
+      "pnx": "pnx"
+    },
+    "exe": {
+      "aarch64-darwin": "sha512-rnBzg2U2OXmoF0xS5g08tit3XCz8f+PmrX1qX1uV84WAVu9waV93+K0DOOeXRgzeuHqAcJ+l9MN3lbpoNeaD2g==",
+      "aarch64-linux": "sha512-HeQj1fF/PQKneumzo/oZdoNIiewkn8ST02pTWKd7i+2a0Rj2j8AZoBm0NVjvnr5KAv1/avZWQp/BJEzuoJZAQg==",
+      "x86_64-linux": "sha512-mZI6YD9EQPK0fNHtOtE4LJMCXQ3PKbtCTXcC2LyYIHv2+dAt1n5uaaXGXNfsZ9WSmO82DkMB/vbjRzKWuFoEzg=="
+    },
+    "integrity": "sha512-WuhLTyCyLNznFuiHdmsb8BknURXIXqm7Zot4ivNcEAznN9B61CfxQlpHwWXshQDGY1z7aPnutxaR3IhdSADd8Q=="
+  },
+  "12.25.1": {
+    "bin": {
+      "pn": "pn",
+      "pnpm": "pnpm",
+      "pnpx": "pnpx",
+      "pnx": "pnx"
+    },
+    "exe": {
+      "aarch64-darwin": "sha512-NXG2kaXA7ui3T7aznhAmG8AwWZ/BmKkxqT9DIIQJ0jU1jLKkRhGce1gbyJ+RAeGKx0HcRHAJbRi38lcHgpCteA==",
+      "aarch64-linux": "sha512-LtURUp1sJoS0ENQtKLk+oTI7oSlcEDHl3SOxxS8AUD/FTmP1AM1htwYwxi+91J+MTinOYqcUFrgb1f87Zn1Vfw==",
+      "x86_64-linux": "sha512-GRsFj54bSmdhceZwrA+zReMfGJw6X6qpC4pJh6iLaUcy3p0fG7A7Zqr70AKmtzvW1Zm2VGkeeIzja6QSkN09Vw=="
+    },
+    "integrity": "sha512-psZ31wNNPXmvE28z2zPNbUEz1z+lZaBr1kqPCW0lN92HoI1o4Y/zd3cf9RwY4uwxvgO0RnDrGeJBiQ6uOu0Bag=="
+  },
   "12.3.0": {
     "bin": {
       "pn": "pn",
