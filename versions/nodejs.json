@@ -1684,5 +1684,10 @@
     "aarch64-darwin": "95274d3d1d7a23fdd2cd5875dac06168f851c8a321d121b58498cb983dfec5da",
     "aarch64-linux": "ec7a5644ec2e6aa4fa2012425ba7255752369da0569fe84b995fbc6ea3c6f495",
     "x86_64-linux": "33f664d9dc3ef193466dd90f67f7b8deda189d1ff8eb8d093fa74f8ce34ee438"
+  },
+  "27.0.0-alpha.0.3.0": {
+    "aarch64-darwin": "42b24f9ba074d1fdece2d147ec4e14af9b35002eaa608f7d4b9f5feecc2057e8",
+    "aarch64-linux": "8b9e8ae6d6978656bb1d442fda53713b903d49e558ed25492a24977d8ecd0ff1",
+    "x86_64-linux": "3c1c79809e2327abe9988179628ffac78dbbad735bd5e8a1901111cc14b07b1c"
   }
 }
