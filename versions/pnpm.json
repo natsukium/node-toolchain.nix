@@ -4541,6 +4541,20 @@
     },
     "integrity": "sha512-BrBV//XNINwSeB3hc87TMQzglRvy7GICEaFgRdVETVyTpmMhB2TvKaZTphBFm6A2jw50+E2AxUcjz5Wq57wNbQ=="
   },
+  "13.0.0-alpha.0": {
+    "bin": {
+      "pn": "pn",
+      "pnpm": "pnpm",
+      "pnpx": "pnpx",
+      "pnx": "pnx"
+    },
+    "exe": {
+      "aarch64-darwin": "sha512-C26/JPq1gy9Xk6iS8V/0jtFRHCRyXFNrn2fu0WoAkfhjt5PmRgmSUanEBOF3RB6S34cPNen+nGzlHuZSPYeFwQ==",
+      "aarch64-linux": "sha512-XrcZhgxj7I1gvKgzAOxwFd7rh23Ru8bECl/tAa1hieYxRNt2M1mBpfnnJ38iz3TLQz+8Z0prIx6P9yYXlt2ntw==",
+      "x86_64-linux": "sha512-ENDSaJf9KNvtKf+FCU/hg67f4IgTDNwPlojZJxRsolGirBWmOy9/WxP5DYjR2Ger79iEucAgx42vb6Q+QGI33w=="
+    },
+    "integrity": "sha512-nFptLwRsv9SLcwTxamwcQ2y/iV1urOUkkcDn5RMw0TK4olqaRm1oj28GhxmmvppEStzqM7ilrXRr8wer9vtbGw=="
+  },
   "2.0.0": {
     "bin": {
       "pnpm": "lib/bin/pnpm.js",
