@@ -2294,6 +2294,13 @@
     },
     "integrity": "sha512-0/VP2B0ZRYbSINWus5ieYnqjzQrYomFiuuKkpuCkF41emQVtjTP2MDSwYz2pQsf1n4Q7q6Nxapg3qCbJqqAeSg=="
   },
+  "10.34.11": {
+    "bin": {
+      "pnpm": "bin/pnpm.cjs",
+      "pnpx": "bin/pnpx.cjs"
+    },
+    "integrity": "sha512-vE6MJGPURhc+Y5rsOoGCyRxCDFTxaEOMa18VRwZ6YKYs5+Egll88TSwNZChktsiDpz6yz7O9b+aavi2oNgaGbA=="
+  },
   "10.34.2": {
     "bin": {
       "pnpm": "bin/pnpm.cjs",
@@ -3246,6 +3253,15 @@
       "pnx": "bin/pnpx.mjs"
     },
     "integrity": "sha512-wTrf2/a6mt25cUyk3JU4gZ1JwW7T8UL/HVCcJZ34JTePaISqbGc7DGfe1dCOfKXgUjk6TWOPcu85gUcpiYNscw=="
+  },
+  "11.29.2": {
+    "bin": {
+      "pn": "bin/pnpm.mjs",
+      "pnpm": "bin/pnpm.mjs",
+      "pnpx": "bin/pnpx.mjs",
+      "pnx": "bin/pnpx.mjs"
+    },
+    "integrity": "sha512-OKXuRj6kdIsjJGm0DCRMFUSY9IcpDZK0pLuPUwWqqG8bIZjfyFNMi3zfJCCfCyaHVqTHUFG2KRWAv5UlCwJ1iA=="
   },
   "11.3.0": {
     "bin": {
@@ -4596,6 +4612,20 @@
       "x86_64-linux": "sha512-ENDSaJf9KNvtKf+FCU/hg67f4IgTDNwPlojZJxRsolGirBWmOy9/WxP5DYjR2Ger79iEucAgx42vb6Q+QGI33w=="
     },
     "integrity": "sha512-nFptLwRsv9SLcwTxamwcQ2y/iV1urOUkkcDn5RMw0TK4olqaRm1oj28GhxmmvppEStzqM7ilrXRr8wer9vtbGw=="
+  },
+  "13.0.0-alpha.1": {
+    "bin": {
+      "pn": "pn",
+      "pnpm": "pnpm",
+      "pnpx": "pnpx",
+      "pnx": "pnx"
+    },
+    "exe": {
+      "aarch64-darwin": "sha512-WPe5y/hNmL5po6jOo1LbCpuCnpHOiNxm1+Cabwq5hHJJu3RqBvFnD+AJg9Cz0VQSIzuJOwfYei2Y2FbqefSuxw==",
+      "aarch64-linux": "sha512-9HA5V2PFUrgRPbUxS0PtsYVRCRi7J1L7irmfEPFkXiqeSTZ4NAtasNBJ1/CYzzViBbqBdwHuHrSNQs5LtBkftw==",
+      "x86_64-linux": "sha512-DNsZLmep6b9LLAIRPc3tRWl/lQ2iNHsgj46jdsKTMvdzXnE6xEmKP4fAGD+dLQv2v8mtmFLcV/AYZodDvvNm9Q=="
+    },
+    "integrity": "sha512-yac1g26LGM/RYjw/yWK30CWRjpxzwDaVa6LeZXfICZ4boPe7W1hfTH8nwGM+7y1SUfkuCQg/BGu6C/A7gQiLuA=="
   },
   "2.0.0": {
     "bin": {
